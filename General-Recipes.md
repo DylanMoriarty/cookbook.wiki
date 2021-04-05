@@ -51,6 +51,34 @@ gdalwarp -co "TFW=YES" blender/dem-clip.tif blender/dem-proj.tif
 
 # ImageMagick
 
+**Brighten Exposure**
+
+```convert [INPUT] -a 20 [OUTPUT]```
+
+**Montage Images**
+
+`montage -geometry [WIDTH]x[HEIGHT] -tile [ROWS]x[COLS] -alpha background -bordercolor [COLOR] -border [SIZE] [INPUTS] [OUTPUT]`
+
+Ex.
+
+```
+montage \
+  -geometry 500x500 \
+  -tile 23x16 \
+  -alpha background \
+  -bordercolor white \
+  -border 5 \
+  $(SQUAREDIMGS) out.png
+```
+
+**Square images**
+
+```convert [INPUT] -flatten -gravity center -crop 1:1 +repage [OUTPUT]```
+
+**Resize images**
+
+```convert [INPUT] -resize [WIDTH]x[HEIGHT] [OUTPUT]```
+
 
 # Video
 
