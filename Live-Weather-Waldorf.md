@@ -31,13 +31,11 @@ You can view the general page for [RTMA here](https://www.nco.ncep.noaa.gov/pmb/
 | VIS  | m        | 0*      | 20000*  | Visibility                          |
 | TCDC | %        | 0*      | 100*    | Total cloud cover                   |
 
-```  ```
-
-    For this tutorial, we're going to focus on temperature. From your Style Panel, choose **Singleband pseudocolor**, and then Band 03.
+5. For this tutorial, we're going to focus on temperature. From your Style Panel, choose **Singleband pseudocolor**, and then Band 03.
 
     ![https://user-images.githubusercontent.com/9341928/123851707-24b4c500-d8e1-11eb-9043-e1444e238be0.png](https://user-images.githubusercontent.com/9341928/123851707-24b4c500-d8e1-11eb-9043-e1444e238be0.png)
 
-4. Now, using the table above we can see this layer is in Celsius. You can make your ramp whatever you'd like to accommodate that, but I've got one pre-baked for you [right here to use](https://github.com/DylanMoriarty/cookbook/blob/master/ingredients/temp-color-ramp-highs.txt). Just save that file, and then open it up in style panel – via clicking that folder icon next to the big ol' Classify button.
+6. Now, using the table above we can see this layer is in Celsius. You can make your ramp whatever you'd like to accommodate that, but I've got one pre-baked for you [right here to use](https://github.com/DylanMoriarty/cookbook/blob/master/ingredients/temp-color-ramp-highs.txt). Just save that file, and then open it up in style panel – via clicking that folder icon next to the big ol' Classify button.
 
     ![Screen Shot 2021-06-29 at 2 01 29 PM](https://user-images.githubusercontent.com/9341928/123853037-9b9e8d80-d8e2-11eb-90ae-8fbfdaa7fb49.png)
 
