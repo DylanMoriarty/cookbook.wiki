@@ -31,7 +31,7 @@ You can view the general page for [RTMA here](https://www.nco.ncep.noaa.gov/pmb/
 | VIS  | m        | 0*      | 20000*  | Visibility                          |
 | TCDC | %        | 0*      | 100*    | Total cloud cover                   |
 
-    For this tutorial, we're going to focus on temperature. From your Style Panel, choose `Singleband pseudocolor`, and then Band 03.
+    For this tutorial, we're going to focus on temperature. From your Style Panel, choose **Singleband pseudocolor**, and then Band 03.
 
     ![https://user-images.githubusercontent.com/9341928/123851707-24b4c500-d8e1-11eb-9043-e1444e238be0.png](https://user-images.githubusercontent.com/9341928/123851707-24b4c500-d8e1-11eb-9043-e1444e238be0.png)
 
