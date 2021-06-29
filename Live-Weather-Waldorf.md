@@ -12,7 +12,7 @@ You can view the general page for [RTMA here](https://www.nco.ncep.noaa.gov/pmb/
 
 3. _More mystery files!_ The ones you'll be interested in here are gonna be: `rtma2p5.tXXz.2dvaranl_ndfd.grb2_wexp`. In this case, the XX corresponds to the hour **IN GMT**. You can subtract four hours from that to get the ET time. 
 
-This is near real-time data, so if you're pulling data for [i]today[/i], you might have to wait for it show up. Good news is that it only lags by about an hour or so.
+  This is near real-time data, so if you're pulling data for [i]today[/i], you might have to wait for it show up. Good news is that it only lags by about an hour or so.
 
 4. Good news – QGIS can open up this monstrosity. Kick it into QGIS. This geotiff has data for multiple weather phenomena baked into it in separate bands. However, because QGIS only loves NOAA so much, you can't read the metadata of the each band to decipher what's what. Here's a quick guide:
 
@@ -31,12 +31,12 @@ This is near real-time data, so if you're pulling data for [i]today[/i], you mig
 | VIS  | m        | 0*      | 20000*  | Visibility                          |
 | TCDC | %        | 0*      | 100*    | Total cloud cover                   |
 
-For this tutorial, we're going to focus on temperature. From your Style Panel, choose `Singleband pseudocolor`, and then Band 03.
+  For this tutorial, we're going to focus on temperature. From your Style Panel, choose `Singleband pseudocolor`, and then Band 03.
 
-<img width="1004" alt="Screen Shot 2021-06-18 at 12 38 26 PM" src="https://user-images.githubusercontent.com/9341928/123851707-24b4c500-d8e1-11eb-9043-e1444e238be0.png">
+    <img width="1004" alt="Screen Shot 2021-06-18 at 12 38 26 PM" src="https://user-images.githubusercontent.com/9341928/123851707-24b4c500-d8e1-11eb-9043-e1444e238be0.png">
 
 4. Now, using the table above we can see this layer is in Celsius. You can make your ramp whatever you'd like to accommodate that, but I've got one pre-baked for you [right here to use](https://github.com/DylanMoriarty/cookbook/blob/master/ingredients/temp-color-ramp-highs.txt). Just save that file, and then open it up in style panel – via clicking that folder icon next to the big ol' Classify button.
 
-![Screen Shot 2021-06-29 at 2 01 29 PM](https://user-images.githubusercontent.com/9341928/123853037-9b9e8d80-d8e2-11eb-90ae-8fbfdaa7fb49.png)
+    ![Screen Shot 2021-06-29 at 2 01 29 PM](https://user-images.githubusercontent.com/9341928/123853037-9b9e8d80-d8e2-11eb-90ae-8fbfdaa7fb49.png)
 
 5. Hit Apply and head off to the races!
