@@ -2,9 +2,9 @@
 
 [General Recipes](https://github.com/DylanMoriarty/cookbook/wiki/General-Recipes)
 
-[Intro to Imagery Satellites, Savory Ed.](https://github.com/DylanMoriarty/cookbook/wiki/Imagery-Satellites)
+[Imagery Satellites, Savory Ed.](https://github.com/DylanMoriarty/cookbook/wiki/Imagery-Satellites-Savory)
 
-[Intro to Data Satellites, Salty Ed.](https://github.com/DylanMoriarty/cookbook/wiki/Imagery-Satellites)
+[Data Satellites, Salty Ed.](https://github.com/DylanMoriarty/cookbook/wiki/Data-Satellites-Salty)
 
 
 **Master Chef Recipes**
