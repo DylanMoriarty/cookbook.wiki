@@ -10,3 +10,4 @@
 **Master Chef Recipes**
 * [Live Weather Waldorf](https://github.com/DylanMoriarty/cookbook/wiki/Live-Weather-Waldorf)
 * [Sentinel AWS Fetcher](https://github.com/DylanMoriarty/cookbook/wiki/Sentinel---AWS-Fetcher)
+* [Google Earth Engine Grits](https://github.com/DylanMoriarty/cookbook/wiki/Google-Earth-Engine-Grits) 
