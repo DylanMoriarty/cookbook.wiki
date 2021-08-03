@@ -6,6 +6,7 @@
 
 [Data Satellites, Salty Ed.](https://github.com/DylanMoriarty/cookbook/wiki/Data-Satellites-Salty)
 
+[Useful Vanilla Make Variables](https://github.com/DylanMoriarty/cookbook/wiki/Vanilla-Variables)
 
 **Master Chef Recipes**
 * [Live Weather Waldorf](https://github.com/DylanMoriarty/cookbook/wiki/Live-Weather-Waldorf)
