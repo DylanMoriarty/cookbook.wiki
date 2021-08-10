@@ -12,7 +12,7 @@ You can view the general page for [RTMA here](https://www.nco.ncep.noaa.gov/pmb/
 
 3. _More mystery files!_ The ones you'll be interested in here are gonna be: `rtma2p5.tXXz.2dvaranl_ndfd.grb2_wexp`. In this case, the XX corresponds to the hour **IN GMT**. You can subtract four hours from that to get the ET time. 
 
-    This is near real-time data, so if you're pulling data for [i]today[/i], you might have to wait for it show up. Good news is that it only lags by about an hour or so.
+    This is near real-time data, so if you're pulling data for _today_, you might have to wait for it show up. Good news is that it only lags by about an hour or so.
 
 4. Good news – QGIS can open up this monstrosity. Kick it into QGIS. This geotiff has data for multiple weather phenomena baked into it in separate bands. However, because QGIS only loves NOAA so much, you can't read the metadata of the each band to decipher what's what. Here's a quick guide:
 
