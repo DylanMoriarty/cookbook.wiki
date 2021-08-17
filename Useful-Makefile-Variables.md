@@ -14,4 +14,6 @@ Color the shell response from ```echo``` commands.
 
 ``` echo "${RED}oh no red error${NC}\n"; \ ```
 
+The ${NC}\n bit is necessary to exit the coloring. Without it, everything your shell spits out will remain that color.
+
 Additional colors: https://gist.github.com/vratiu/9780109
