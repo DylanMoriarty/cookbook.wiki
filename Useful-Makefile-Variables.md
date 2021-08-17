@@ -36,11 +36,11 @@ The above will return ```21-08-17--10-31```. You could also do:
 
  ```DATE= `date +'%y%m%d'` ```
 
-Which returns ```210817```, or
+Which returns `210817`, or
 
 ```DATE= `date +'%m%d_%H'` ```
 
-which returns ```0817_10```.
+which returns `0817_10`.
 
 It's pretty forgiving, thankfully.
 
