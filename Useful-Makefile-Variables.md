@@ -30,7 +30,20 @@ This lets you check exactly what the output looks like for each step, and most i
 ## Date
 Create a string variable based on the current date & time.
 
-```DATE= `date +'%y-%m-%d--%H-%M'```
+```DATE= `date +'%y-%m-%d--%H-%M'` ```
+
+The above will return ```21-08-17--10-31```. You could also do:
+
+ ```DATE= `date +'%y%m%d'` ```
+
+Which returns ```210817```, or
+
+```DATE= `date +'%m%d_%H'` ```
+
+which returns ```0817_10```.
+
+It's pretty forgiving, thankfully.
+
 
 ## Colors
 Color the shell response from ```echo``` commands.
