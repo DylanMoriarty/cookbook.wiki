@@ -47,6 +47,11 @@ Ex.
 gdalwarp -co "TFW=YES" blender/dem-clip.tif blender/dem-proj.tif
 ```
 
+**Fix no-negative longitude geotiffs**
+
+```
+gdalwarp [INPUT] [OUTPUT] -s_srs '+proj=longlat +datum=WGS84 +lon_warp=180' -t_srs '+proj=longlat +datum=WGS84' 
+```
 
 
 # ImageMagick
