@@ -1,8 +1,10 @@
-Based on the tutorial found [here](https://digital-geography.com/accessing-landsat-and-sentinel-2-on-amazon-web-services/).
+_Warning: Super rough outline below!_
 
-This downloads a cloudless 120m tile of Sentinel imagery for anywhere, worldwide.
+To do the following, this will require working knowledge of command line tools, makefiles, and no fear of AWS.
 
-First, we declare a variable where we store which tiles we want to fetch. Based on this grid:
+To start, you'll need to set your machine up to download files from AWS. This guide [here](https://digital-geography.com/accessing-landsat-and-sentinel-2-on-amazon-web-services/) is pretty fantastic for that.
+
+First, we need to suss out which region we want imagery for. The cloudless sentinel imagery is stored in chunks according to the following grid:
 
 ![](https://hls.gsfc.nasa.gov/wp-content/uploads/2016/03/MGRS_GZD-1.png)
 
