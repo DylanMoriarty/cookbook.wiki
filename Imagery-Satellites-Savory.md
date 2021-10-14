@@ -7,7 +7,7 @@ Resolution
 
 # Commercial Satellite Providers
 
-### MAXAR
+### MAXAR (formerly Digital Globe)
 
 ### Planet
 
