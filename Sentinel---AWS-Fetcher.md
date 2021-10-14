@@ -54,7 +54,7 @@ scaleRawBands:
 	done
 ```
 
-This is a mess. But, it converts those individual bands into RGB GeoTiffs we can work with. Most of the mess comes from trying to make sure there's an alpha channel in the images.
+Below is the messiest part of this. It converts those individual bands into RGB GeoTiffs we can work with, which is straightforward, and then also add in an alpha channel, which is not. It works, but definitely needs to be cleaned up.
 
 ```
 bandsToRGB:
