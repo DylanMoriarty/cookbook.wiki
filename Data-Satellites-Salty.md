@@ -8,3 +8,8 @@ Extra note on Bands
 
 ### Vegetation, NDVI's
 
+### RTMA
+
+### VIIRS (wildfires)
+
+### VIIRS (night-time imagery)
