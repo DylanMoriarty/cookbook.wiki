@@ -3,6 +3,7 @@
 ### Goddard Earth Observing System – Forward Processing (GEOS-FP)
 
 **Use case**: Near-real-time values of global temperature or wind data at the country level. Data provided in GMT.
+
 **Details**
 
 > "GEOS FP ("forward processing") is the current operational met data product from NASA/GMAO. GEOS-FP has finer native horizontal resolution (0.25° lat x 0.3125° lon) and temporal resolution (hourly data and 3-hourly data) than older GMAO met products such as GEOS-5.2.0, the MERRA reanalysis, and GEOS-4."
@@ -32,6 +33,8 @@
 
 **FTP portal**: [https://portal.nccs.nasa.gov/datashare/gmao/geos-fp/das/](https://portal.nccs.nasa.gov/datashare/gmao/geos-fp/das/)
 
+------
+
 ### Real-Time Mesoscale Analysis (RTMA)
 
 **Use case**: Great resolution, real-time data for the United States only. Updates very close to real time.
@@ -59,6 +62,8 @@
 **Note**: Only past 15 days are stored on the FTP site.
 
 **FTP portal**: [https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtma/prod/](https://nomads.ncep.noaa.gov/pub/data/nccf/com/rtma/prod/)
+
+------
 
 ### Global Forecast System (GFS)
 
