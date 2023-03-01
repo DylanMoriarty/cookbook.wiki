@@ -8,11 +8,11 @@
 
 > "GEOS FP ("forward processing") is the current operational met data product from NASA/GMAO. GEOS-FP has finer native horizontal resolution (0.25° lat x 0.3125° lon) and temporal resolution (hourly data and 3-hourly data) than older GMAO met products such as GEOS-5.2.0, the MERRA reanalysis, and GEOS-4."
 
-[Additional information and details](http://wiki.seas.harvard.edu/geos-chem/index.php/GEOS-FP)
+[Read more about this dataset here](http://wiki.seas.harvard.edu/geos-chem/index.php/GEOS-FP)
 
 **File type**: nc4
 
-**Datasets**: [Details](https://wiki.seas.harvard.edu/geos-chem/index.php/List_of_GEOS-FP_met_fields) 
+**Datasets**:
 
 | Dataset      | Units | Subdataset |
 | ----------- | ----------- | ----- |
@@ -20,6 +20,8 @@
 | Surface wind speed | m/s | "FILE.nc4":SPEEDLML |
 | Surface humidity | kg | "FILE.nc4":QLML |
 | Surface pressure | [hPa](https://www.metoffice.gov.uk/weather/learn-about/weather/how-weather-works/high-and-low-pressure#:~:text=Pressure%20is%20measured%20in%20hectoPascals,on%20the%20area%20around%20it.) | "FILE.nc4":PS |
+
+[Field details](https://wiki.seas.harvard.edu/geos-chem/index.php/List_of_GEOS-FP_met_fields) 
 
 **Resolution**: 4 pixels per latitude. (0.25° lat x 0.3125° lon)
 
