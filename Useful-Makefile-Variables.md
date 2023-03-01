@@ -65,8 +65,12 @@ Additional colors: https://gist.github.com/vratiu/9780109
 
 **gif to mp4**. Scaling is necessary on the off chance your gif doesn't have an even width.
 
-```ffmpeg -i [INPUT.gif] -movflags faststart -pix_fmt yuv420p -vf "scale=trunc(iw/2)*2:trunc(ih/2)*2" [OUTPUT].mp4```
+```
+ffmpeg -i [INPUT.gif] -movflags faststart -pix_fmt yuv420p -vf "scale=trunc(iw/2)*2:trunc(ih/2)*2" [OUTPUT].mp4
+```
 
 Change video speed, via replacing SPEED below with a number. Greater than 1 slows it down, decimals less than 1 (0.5 for example) quicken it.
 
-```ffmpeg -i video.mp4 -filter_complex "[0:v]setpts=SPEED*PTS[v]" -map "[v]" output.mp4```
+```
+ffmpeg -i video.mp4 -filter_complex "[0:v]setpts=SPEED*PTS[v]" -map "[v]" output.mp4
+```
