@@ -3,7 +3,6 @@
 ### Goddard Earth Observing System – Forward Processing (GEOS-FP)
 
 **Use case**: Near-real-time values of global temperature or wind data at the country level. Data provided in GMT.
-
 **Details**
 
 > "GEOS FP ("forward processing") is the current operational met data product from NASA/GMAO. GEOS-FP has finer native horizontal resolution (0.25° lat x 0.3125° lon) and temporal resolution (hourly data and 3-hourly data) than older GMAO met products such as GEOS-5.2.0, the MERRA reanalysis, and GEOS-4."
