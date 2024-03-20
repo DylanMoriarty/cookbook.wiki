@@ -96,3 +96,25 @@ Ex.
 
 `ffmpeg -r 20 -f image2 -s 1060x880 -pattern_type glob -i "2020_output_fin/*.png" -vcodec libx264 -crf 25  -pix_fmt yuv420p 2020.mp4`
 
+# Blender
+
+Blender renders from the safety of your terminal!
+
+```
+BLEND=/Applications/Blender.app/Contents/MacOS/Blender
+
+blender:
+	$(BLEND) \
+		-b blends/$(FILE).blend \
+		-o ./renders/scene_$(FILE)_ \
+		-F PNG -f $(FILE);
+
+blenders:
+	mkdir -p renders
+	for b in $(SECTIONS); do \
+		$(BLEND) \
+		-b blends/$$b.blend \
+		-o ./renders/scene_$$b_ \
+		-F PNG -f $$b; \
+	done
+```
